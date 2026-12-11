@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" width="985" height="540" font-size="16px">
+<style>.key{fill:#ffa657}.value{fill:#a5d6ff}.text{fill:#c9d1d9}.dots{fill:#616e7f}.add{fill:#3fb950}.del{fill:#f85149}text,tspan{white-space:pre}</style>
+<rect width="985" height="540" fill="#161b22" rx="15"/>
+<text x="15" y="30" class="text">
+<tspan x="15" dy="0">                   -%@-   *#        </tspan>
+<tspan x="15" dy="20">                  +@@#   *@@.       </tspan>
+<tspan x="15" dy="20">                -*@%%%%##@%@.       </tspan>
+<tspan x="15" dy="20">           :*%%%@@%@%@%@@%@*        </tspan>
+<tspan x="15" dy="20">       .--=*#%@@%%%%#+*%%%%*:       </tspan>
+<tspan x="15" dy="20">      .*#@@@@%%@%%%#+#%@%@%%#:      </tspan>
+<tspan x="15" dy="20">     .*#%%%@##%%%###%%%+:+%@%-:     </tspan>
+<tspan x="15" dy="20"> ---+%%%%%%--+#%#%%%@%%: *==%*-:    </tspan>
+<tspan x="15" dy="20">:++#+=#%%%- *=#@%@@@%@@=:-  %@#.    </tspan>
+<tspan x="15" dy="20">:*= -#%%@- ++#@%%%**%+=+:   #%:     </tspan>
+<tspan x="15" dy="20">+:.+%%%%*  -%%%**@. +%*+:   =@-     </tspan>
+<tspan x="15" dy="20">.=*#*#%%.  -@@%-.=   +@@#.  :-#*-   </tspan>
+<tspan x="15" dy="20">+: =#%@+   +++@+    =#%#=*=.=*=*%#=.</tspan>
+<tspan x="15" dy="20">: *#%%%-  :#. #@#:.+%@%+=**+.%@%%%@%</tspan>
+<tspan x="15" dy="20"> =%#%@#.  +=  +%@%%@@@@%@@@%#%%@@#%@</tspan>
+<tspan x="15" dy="20">:#**%@=  .*.  =##@%%%#::-+#@@%%%%%@%</tspan>
+<tspan x="15" dy="20">#**=*%=  .+    *%@##%=     .*@@@@@#.</tspan>
+<tspan x="15" dy="20">=*# :@=  .=    *@+-*%=       =+*+:  </tspan>
+<tspan x="15" dy="20">:::. @=  .+. =*%%.--%#              </tspan>
+<tspan x="15" dy="20">     %*   =- -#%* =:*@-             </tspan>
+<tspan x="15" dy="20">     %%:  :* :#%+ -#+*%=            </tspan>
+<tspan x="15" dy="20">    +@%@=. :  #%+  #%=*@+:          </tspan>
+<tspan x="15" dy="20">   =@@+*#-    -%=  +=*-+%@%+:.      </tspan>
+<tspan x="15" dy="20">  +@#=  -      ++  =-.  :*=+#+.     </tspan>
+<tspan x="15" dy="20">  :=.          .*.                  </tspan>
+</text>
+<text x="390" y="90" class="text">
+<tspan x="390" dy="0"><tspan class="text">talib@TalibLabs </tspan><tspan class="dots">----------------------------------------</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">Uptime</tspan><tspan class="text">:</tspan><tspan class="dots"> ................... </tspan><tspan class="value">2 years, 8 months on GitHub</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">Host</tspan><tspan class="text">:</tspan><tspan class="dots"> ....................................... </tspan><tspan class="value">TalibLabs</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">Editor</tspan><tspan class="text">:</tspan><tspan class="dots"> ................................... </tspan><tspan class="value">Claude Code</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">.</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="text">:</tspan><tspan class="dots"> .. </tspan><tspan class="value">Python, JavaScript, HTML, CSS</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">Languages.Real</tspan><tspan class="text">:</tspan><tspan class="dots"> ....................... </tspan><tspan class="value">Arabic, English</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">.</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">Interests</tspan><tspan class="text">:</tspan><tspan class="dots"> ........... </tspan><tspan class="value">Arabic language, Classical texts</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">Interests.Tech</tspan><tspan class="text">:</tspan><tspan class="dots"> ................ </tspan><tspan class="value">Web design, Automation</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">.</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">Contact </tspan><tspan class="dots">------------------------------------------------</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">Website</tspan><tspan class="text">:</tspan><tspan class="dots"> ................................ </tspan><tspan class="value">lycheefsh.com</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">GitHub</tspan><tspan class="text">:</tspan><tspan class="dots"> .......................... </tspan><tspan class="value">github.com/TalibLabs</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">.</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">GitHub Stats </tspan><tspan class="dots">-------------------------------------------</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">Repos</tspan><tspan class="text">:</tspan><tspan class="dots"> ................. </tspan><tspan class="value">3</tspan><tspan class="text"> | </tspan><tspan class="key">Stars</tspan><tspan class="text">:</tspan><tspan class="dots"> .................. </tspan><tspan class="value">1</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">Commits</tspan><tspan class="text">:</tspan><tspan class="dots"> .............. </tspan><tspan class="value">17</tspan><tspan class="text"> | </tspan><tspan class="key">Followers</tspan><tspan class="text">:</tspan><tspan class="dots"> .............. </tspan><tspan class="value">0</tspan></tspan>
+<tspan x="390" dy="20"><tspan class="text">. </tspan><tspan class="key">Lines of Code</tspan><tspan class="text">:</tspan><tspan class="dots"> ................ </tspan><tspan class="value">1,796</tspan><tspan class="text"> ( </tspan><tspan class="add">1,817++</tspan><tspan class="text">, </tspan><tspan class="del">21--</tspan><tspan class="text"> )</tspan></tspan>
+</text></svg>
